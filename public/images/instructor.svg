@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 450" fill="none">
+  <!-- Glowing background elements inside the SVG -->
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4FC3F7" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#4FC3F7" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BFE9FF" />
+      <stop offset="100%" stop-color="#0288d1" />
+    </linearGradient>
+    <linearGradient id="laptopGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4FC3F7" />
+      <stop offset="100%" stop-color="#0B2545" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Glow -->
+  <circle cx="200" cy="225" r="180" fill="url(#glow)" />
+
+  <!-- Abstract Code Lines in background -->
+  <path d="M 50 150 L 120 150" stroke="#4FC3F7" stroke-width="3" stroke-linecap="round" opacity="0.3"/>
+  <path d="M 50 170 L 90 170" stroke="#4FC3F7" stroke-width="3" stroke-linecap="round" opacity="0.2"/>
+  <path d="M 280 120 L 350 120" stroke="#BFE9FF" stroke-width="3" stroke-linecap="round" opacity="0.3"/>
+  <path d="M 280 140 L 320 140" stroke="#BFE9FF" stroke-width="3" stroke-linecap="round" opacity="0.2"/>
+
+  <!-- Developer Silhouette Silhouette -->
+  <!-- Head -->
+  <circle cx="200" cy="140" r="45" fill="url(#bodyGrad)" />
+  
+  <!-- Neck -->
+  <path d="M 185 180 L 215 180 L 210 210 L 190 210 Z" fill="url(#bodyGrad)" opacity="0.9" />
+
+  <!-- Shoulders & Body -->
+  <path d="M 110 260 C 110 220, 140 210, 200 210 C 260 210, 290 220, 290 260 L 290 380 L 110 380 Z" fill="url(#bodyGrad)" />
+
+  <!-- Laptop (Front view) -->
+  <path d="M 140 350 L 260 350 L 270 380 L 130 380 Z" fill="#0B2545" stroke="#4FC3F7" stroke-width="2" />
+  <path d="M 150 350 L 150 290 C 150 285, 250 285, 250 290 L 250 350 Z" fill="url(#laptopGrad)" stroke="#4FC3F7" stroke-width="1.5" opacity="0.95" />
+  
+  <!-- Code screen glow lines -->
+  <path d="M 170 310 L 230 310" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.8" />
+  <path d="M 180 325 L 220 325" stroke="#4FC3F7" stroke-width="3" stroke-linecap="round" opacity="0.9" />
+  <path d="M 190 335 L 210 335" stroke="#BFE9FF" stroke-width="3" stroke-linecap="round" opacity="0.7" />
+
+  <!-- Decorative floating symbols (brackets) -->
+  <text x="70" y="240" fill="#4FC3F7" font-family="monospace" font-size="28" font-weight="bold" opacity="0.4">&lt;/&gt;</text>
+  <text x="300" y="240" fill="#BFE9FF" font-family="monospace" font-size="28" font-weight="bold" opacity="0.4">{}</text>
+</svg>
